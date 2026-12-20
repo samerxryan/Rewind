@@ -1,0 +1,6 @@
+{
+  "name": "Rewind",
+  "description": "Rewind — a retro-futuristic iPod-inspired Android MP3 player with an interactive click wheel, Media3 background playback, pixel-art visualizer, equalizer, and deep OLED customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
